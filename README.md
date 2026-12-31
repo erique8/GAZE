@@ -3,6 +3,12 @@
 What would it take to make a pair of printed eyes look back at someone moving in front of a camera?
 
 I built a pair of animatronic eyes and connected them to TouchDesigner. As a person moves in the camera frame, the mechanism turns the eyes to follow their face.
+## Live Demo
+
+Real-time facial tracking using TouchDesigner and 3D-printed animatronic eyes.
+
+
+
 
 ## How it works
 
