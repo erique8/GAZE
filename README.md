@@ -6,6 +6,9 @@ I built a pair of animatronic eyes and connected them to TouchDesigner. As a per
 ## Live Demo
 
 Real-time facial tracking using TouchDesigner and 3D-printed animatronic eyes.
+[屏幕录制 2027-01-02 000554.zip](https://github.com/user-attachments/files/37082514/2027-01-02.000554.zip)
+
+
 
 
 
